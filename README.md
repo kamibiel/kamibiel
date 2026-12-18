@@ -57,6 +57,17 @@ Site portfólio desenvolvido para um cliente.
 Une as cartas de Pokémon TCG a uma Pokédex: você registra suas cartas no Pokémon correspondente e monta suas coleções.
 PWA em **React + Tailwind**, API em **C# .NET** (REST, JWT, EF Core) com **MySQL**, tudo em **Docker**. Acompanhe: [@dexdeck.app](https://www.instagram.com/dexdeck.app/)
 
+**[Solutions Track](https://github.com/kamibiel/SolutionTrack)**<br>
+Plataforma web para registrar erros de sistemas e as soluções de cada um: busca avançada, níveis de acesso (admin, usuário, cliente), feedback das soluções e relatórios dos problemas mais recorrentes.
+Feita em **ASP.NET Core** com **EF Core** e **MySQL**.
+
+**Trocado**<br>
+App de controle de gastos. Front em **React + Tailwind**, API REST em **C# .NET 8**, **MySQL/MariaDB** e ambiente todo em **Docker**.
+
+**Drakkar** · `IA`<br>
+Orquestrador multi-agente de IA: um painel (web, iPhone e desktop) que coloca vários agentes trabalhando em paralelo na VPS. Cada tarefa roda isolada na própria branch, com logs ao vivo, e no fim você revisa o diff e aprova ou descarta.
+Feito em **.NET 8** (SignalR, EF Core, JWT) com front em **Expo** (um código para web, iOS e Android).
+
 ## `// 04` Itens open source
 
 | Item | O que faz | Stack |
@@ -66,11 +77,18 @@ PWA em **React + Tailwind**, API em **C# .NET** (REST, JWT, EF Core) com **MySQL
 
 ## `// 05` Mods · Grounded 2
 
-Feitos por engenharia reversa do jogo (Unreal Engine), publicados no Nexus Mods e usados por outros jogadores:
+Feitos por engenharia reversa do jogo (Unreal Engine) em Lua com UE4SS, publicados no Nexus Mods e usados por outros jogadores. Nenhum substitui arquivos do jogo.
 
-- [**Handy Gnat Anywhere**](https://github.com/kamibiel/handy-gnat-anywhere): libera o modo construção em todas as dificuldades
-- [**Perfect Block Assist**](https://github.com/kamibiel/perfect-block-assist): barra de timing para acertar o Perfect Block
-- [**AutoStation**](https://github.com/kamibiel/autostation): abastece as estações de produção automaticamente a partir dos baús
+| Mod | O que faz | Links |
+|---|---|---|
+| **KamiHub** | Um menu dentro do jogo (F6) que junta as opções de todos os mods Kami, com efeito na hora | [GitHub](https://github.com/kamibiel/kami-hub) · [Nexus](https://www.nexusmods.com/grounded2/mods/297) |
+| **KamiBuild** | Usa materiais de baús mais distantes para construir; F9 completa os projetos inacabados ao redor | [GitHub](https://github.com/kamibiel/kami-build) · [Nexus](https://www.nexusmods.com/grounded2/mods/294) |
+| **KamiGather** | Recursos coletados vão direto pra mochila, com multiplicador opcional; F7 recolhe os itens soltos | [GitHub](https://github.com/kamibiel/kami-gather) · [Nexus](https://www.nexusmods.com/grounded2/mods/295) |
+| **KamiStorage** | Pilhas de até 9999 itens, baús e paletes maiores, troncos e tábuas na mochila | [GitHub](https://github.com/kamibiel/kami-storage) · [Nexus](https://www.nexusmods.com/grounded2/mods/298) |
+| **KamiPlayerTweaks** | Ajusta stamina, velocidade, tempo caído, espaços de mutação e chance de carta dourada | [GitHub](https://github.com/kamibiel/kami-player-tweaks) · [Nexus](https://www.nexusmods.com/grounded2/mods/296) |
+| **Handy Gnat Anywhere** | Libera o modo construção em todas as dificuldades | [GitHub](https://github.com/kamibiel/handy-gnat-anywhere) |
+| **Perfect Block Assist** | Barra de timing para acertar o Perfect Block | [GitHub](https://github.com/kamibiel/perfect-block-assist) |
+| **AutoStation** · `beta` | Mantém as estações de produção rodando com itens dos baús próximos | [GitHub](https://github.com/kamibiel/autostation) |
 
 ---
 
