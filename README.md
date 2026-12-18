@@ -3,7 +3,7 @@
 <div align="center">
 
 **Gabriel Bonifácio · Kamibiel**<br>
-Dev full-stack · C# .NET · PHP · Vue · React
+Dev full-stack · C# .NET · PHP/Laravel · Vue · React · Flutter
 
 Crio sistemas web sob medida, APIs, apps e sites para pequenos negócios, startups e a comunidade gamer.<br>
 Do código à hospedagem, com deploy automatizado e suporte depois que a partida termina.
@@ -24,7 +24,7 @@ Do código à hospedagem, com deploy automatizado e suporte depois que a partida
 |---|---|
 | **Sistemas web** | Gestão de estoque e vendas, cadastros, painéis administrativos, áreas do cliente |
 | **APIs e back-end** | APIs REST em C# .NET ou PHP, autenticação JWT, integrações entre sistemas |
-| **Apps mobile** | Apps e PWAs para iOS e Android, ligados à sua API |
+| **Apps mobile e desktop** | Apps em Flutter e Expo para iOS, Android e Windows, e PWAs ligados à sua API |
 | **IA e automação** | Assistentes de IA dentro do seu sistema, agentes e automação de processos repetitivos |
 | **Sites e portfólios** | Sites institucionais, portfólios e landing pages rápidas e responsivas |
 | **Migração de legado** | Bancos Firebird antigos para MySQL/MariaDB, modernização de sistemas desktop |
@@ -44,8 +44,20 @@ código
 
 ## `// 03` Quests completas (em produção)
 
-**Plataforma de gestão de estoque e vendas**<br>
-SaaS usado por **cerca de 1000 clientes** para controlar estoque e vendas. Desenvolvo, mantenho e hospedo de ponta a ponta.
+### Na Total Control Technology
+
+**Total On**<br>
+Plataforma SaaS multi-empresa de gestão (ERP + PDV) usada por **cerca de 1000 clientes** para controlar estoque e vendas.
+Desenvolvo e mantenho a plataforma em **Laravel + Vue** (Inertia) com **MySQL** e **Docker**, incluindo:
+
+- **PDV e NFC-e** na web, com parâmetros de caixa e impressão
+- **NFC-e Desktop e Food Desktop** em **Flutter** (Windows): clientes que funcionam offline e substituem o sistema antigo em Delphi
+- **Food:** mapa de mesas, controle de entregas, loja de delivery, cardápio digital e modo touch
+- **Catálogo online** com pedidos e promoções
+- **Pagamentos** com cartão e Pix pela Rede Itaú
+- **Blog e site institucional** da Total Control
+
+### Para clientes
 
 **[VetArena](https://vetarena.com.br)**<br>
 Sistema web sob medida, em produção. Ambientes separados de desenvolvimento e produção, e cada atualização vai pro ar com deploy automático na VPS.
@@ -53,20 +65,24 @@ Sistema web sob medida, em produção. Ambientes separados de desenvolvimento e 
 **[Photo e Luz](https://photoeluz.com.br)**<br>
 Site portfólio desenvolvido para um cliente.
 
-**DexDeck** · `em desenvolvimento`<br>
-Une as cartas de Pokémon TCG a uma Pokédex: você registra suas cartas no Pokémon correspondente e monta suas coleções.
-PWA em **React + Tailwind**, API em **C# .NET** (REST, JWT, EF Core) com **MySQL**, tudo em **Docker**. Acompanhe: [@dexdeck.app](https://www.instagram.com/dexdeck.app/)
+### Projetos próprios
 
 **[Solutions Track](https://github.com/kamibiel/SolutionTrack)**<br>
 Plataforma web para registrar erros de sistemas e as soluções de cada um: busca avançada, níveis de acesso (admin, usuário, cliente), feedback das soluções e relatórios dos problemas mais recorrentes.
 Feita em **ASP.NET Core** com **EF Core** e **MySQL**.
 
-**Trocado**<br>
-App de controle de gastos. Front em **React + Tailwind**, API REST em **C# .NET 8**, **MySQL/MariaDB** e ambiente todo em **Docker**.
+## `// 03.1` Quests em andamento
 
-**Drakkar** · `IA`<br>
+**Drakkar** · `em desenvolvimento` · `IA`<br>
 Orquestrador multi-agente de IA: um painel (web, iPhone e desktop) que coloca vários agentes trabalhando em paralelo na VPS. Cada tarefa roda isolada na própria branch, com logs ao vivo, e no fim você revisa o diff e aprova ou descarta.
 Feito em **.NET 8** (SignalR, EF Core, JWT) com front em **Expo** (um código para web, iOS e Android).
+
+**Trocado** · `em desenvolvimento`<br>
+App de controle de gastos. Front em **React + Tailwind**, API REST em **C# .NET 8**, **MySQL/MariaDB** e ambiente todo em **Docker**.
+
+**DexDeck** · `em desenvolvimento`<br>
+Une as cartas de Pokémon TCG a uma Pokédex: você registra suas cartas no Pokémon correspondente e monta suas coleções.
+PWA em **React + Tailwind**, API em **C# .NET** (REST, JWT, EF Core) com **MySQL**, tudo em **Docker**. Acompanhe: [@dexdeck.app](https://www.instagram.com/dexdeck.app/)
 
 ## `// 04` Itens open source
 
@@ -98,11 +114,14 @@ Feitos por engenharia reversa do jogo (Unreal Engine) em Lua com UE4SS, publicad
 ![C#](https://img.shields.io/badge/C%23-1C1921?style=for-the-badge&logo=csharp&logoColor=B48CFF)
 ![.NET](https://img.shields.io/badge/.NET-1C1921?style=for-the-badge&logo=dotnet&logoColor=B48CFF)
 ![PHP](https://img.shields.io/badge/PHP-1C1921?style=for-the-badge&logo=php&logoColor=B48CFF)
+![Laravel](https://img.shields.io/badge/Laravel-1C1921?style=for-the-badge&logo=laravel&logoColor=B48CFF)
 ![Node.js](https://img.shields.io/badge/Node.js-1C1921?style=for-the-badge&logo=nodedotjs&logoColor=B48CFF)
 
 `FRONT-END E MOBILE`<br>
 ![Vue.js](https://img.shields.io/badge/Vue.js-1C1921?style=for-the-badge&logo=vuedotjs&logoColor=B48CFF)
 ![React](https://img.shields.io/badge/React-1C1921?style=for-the-badge&logo=react&logoColor=B48CFF)
+![Flutter](https://img.shields.io/badge/Flutter-1C1921?style=for-the-badge&logo=flutter&logoColor=B48CFF)
+![Expo](https://img.shields.io/badge/Expo-1C1921?style=for-the-badge&logo=expo&logoColor=B48CFF)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1C1921?style=for-the-badge&logo=typescript&logoColor=B48CFF)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1C1921?style=for-the-badge&logo=javascript&logoColor=B48CFF)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1C1921?style=for-the-badge&logo=tailwindcss&logoColor=B48CFF)
