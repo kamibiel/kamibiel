@@ -10,7 +10,7 @@ Do código à hospedagem, com deploy automatizado e suporte depois que a partida
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-kamibiel.github.io-7C3AED?style=for-the-badge)](https://kamibiel.github.io/)
 [![LinkedIn](https://img.shields.io/badge/Bora_conversar-LinkedIn-FF7A1A?style=for-the-badge&logo=linkedin&logoColor=121015&labelColor=121015)](https://www.linkedin.com/in/gabriel-bonifácio-oliveira-403298138/)
-[![Instagram](https://img.shields.io/badge/@kamibieloficial-121015?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kamibieloficial/)
+[![Instagram](https://img.shields.io/badge/@gabs.boliveira-121015?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabs.boliveira/)
 [![X](https://img.shields.io/badge/@gabs__boliveira-121015?style=for-the-badge&logo=x&logoColor=white)](https://x.com/gabs_boliveira)
 ![Discord](https://img.shields.io/badge/.kamibiel-121015?style=for-the-badge&logo=discord&logoColor=white)
 
