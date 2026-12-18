@@ -8,7 +8,7 @@ Dev full-stack · C# .NET · PHP/Laravel · Vue · React · Flutter
 Crio sistemas web sob medida, APIs, apps e sites para pequenos negócios, startups e a comunidade gamer.<br>
 Do código à hospedagem, com deploy automatizado e suporte depois que a partida termina.
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-kamibiel.vercel.app-7C3AED?style=for-the-badge)](https://kamibiel.vercel.app/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-kamibiel.github.io-7C3AED?style=for-the-badge)](https://kamibiel.github.io/)
 [![LinkedIn](https://img.shields.io/badge/Bora_conversar-LinkedIn-FF7A1A?style=for-the-badge&logo=linkedin&logoColor=121015&labelColor=121015)](https://www.linkedin.com/in/gabriel-bonifácio-oliveira-403298138/)
 [![Instagram](https://img.shields.io/badge/@kamibieloficial-121015?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kamibieloficial/)
 [![X](https://img.shields.io/badge/@gabs__boliveira-121015?style=for-the-badge&logo=x&logoColor=white)](https://x.com/gabs_boliveira)
